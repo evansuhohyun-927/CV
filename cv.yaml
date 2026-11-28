@@ -1,0 +1,506 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+#
+# ──────────────────────────────────────────────────────────────────────────────
+#  Suho Hyun — CV source
+#  이 파일만 고치면 GitHub Actions가 PDF(Suho_Hyun_CV.pdf)를 자동으로 다시 만듭니다.
+#  - 굵게: **텍스트**   기울임: *텍스트*   링크: [보이는 글자](https://주소)
+#  - 들여쓰기는 스페이스 2칸 단위 (Tab 금지)
+#  - 콜론(:)이 들어간 문장은 작은따옴표 '...' 로 감싸기
+# ──────────────────────────────────────────────────────────────────────────────
+
+cv:
+  name: Suho Hyun
+  headline: Undergraduate Researcher · Rehabilitation & Movement Science
+  location: Seoul, South Korea
+  email: evansuhohyun@yonsei.ac.kr
+  # phone: "+82 10-2595-0568"   # 공개 저장소라 비활성화. 필요하면 앞의 # 지우기
+  website: https://evansuhohyun.netlify.app/
+  social_networks:
+    - network: ORCID
+      username: 0000-0001-6575-9411
+    - network: LinkedIn
+      username: suhohyun
+
+  sections:
+
+    # ── SUMMARY ────────────────────────────────────────────────────────────
+    summary:
+      - >-
+        Undergraduate researcher in rehabilitation and movement science at Yonsei University,
+        building on 93 credits of physical therapy training (ranked 4th of 45), 427 h preparing
+        light, heat, and electrotherapy as a physical therapy aide, and 206 h of clinical
+        observation in the US and Japan. Recorded surface EMG in a Boston University summer
+        physiology course laboratory, collected EEG data with a 14-channel consumer headset,
+        guided participants through a usability evaluation of a gait trainer for stroke patients
+        with hemiparesis, and analyzed an existing longitudinal dataset with linear mixed models
+        in R (AI-assisted). Second author of a 2026 bioRxiv preprint on a community-based pilot
+        study with consumer-grade EEG; first author and presenter of a team poster on a vestibular
+        rehabilitation RCT (role centered on the presentation, not the study; Outstanding Poster
+        Award, Prof. Yun Hee Sung's Lab).
+
+    # ── CORE COMPETENCIES ──────────────────────────────────────────────────
+    core_competencies:
+      - label: Rehabilitation foundations
+        details: >-
+          Light, heat, and electrotherapy preparation (427 h as a physical therapy aide);
+          coursework in anatomy, kinesiology, and orthopedic and neurological evaluation
+          (Clinical Kinesiology I & II, Anatomy, Orthopedics, PT Diagnosis, Evaluation and
+          Practice: all A+).
+      - label: Human-subjects data collection
+        details: >-
+          Surface EMG (iWorx LS4) in a Boston University summer physiology course laboratory;
+          co-designed a 2-person team sEMG protocol (SENIAM electrode placement, MIQ-3); EEG data
+          collection (14-channel consumer headset); guided participants through device use and
+          evaluation forms in a usability evaluation.
+      - label: Data analysis
+        details: >-
+          R (linear mixed models); R work is AI-assisted (reads, runs, and adapts scripts).
+          SPSS (t-tests, ANOVA, correlations).
+      - label: Lab methods (training level)
+        details: Whole-cell patch-clamp, FRET, and confocal imaging.
+      - label: Research communication
+        details: >-
+          Research posters and presentations; manuscript editing (reference formatting to
+          journal style, grammar).
+
+    # ── RESEARCH EXPERIENCE ────────────────────────────────────────────────
+    research_experience:
+      - position: Co-investigator (second author) — Community-Based EEG Study
+        company: Social Engagement Fund, Yonsei University · Seoul
+        date: Jun 2026 – Present
+        highlights:
+          - >-
+            Contributed to conceptualization, investigation (data collection in 2 of 3 weeks),
+            and manuscript review and editing for a community-based pilot study of adults with
+            developmental disabilities.
+          - >-
+            Co-authored the bioRxiv preprint (Oct 2026) on probabilistic reversal learning and
+            resting-state EEG (14-channel headset); 16 adults recruited, 12 analyzed. Submitted
+            to *IGEE Proceedings*.
+
+      - position: Senior Thesis (UBC4001, degree coursework; A+)
+        company: Biological Health Psychology Lab, Yonsei University · Seoul
+        date: Mar 2026 – Jun 2026
+        highlights:
+          - >-
+            Analyzed an existing 4-week longitudinal dataset (N = 54; secondary analysis, did not
+            collect the data) with linear mixed models in R.
+          - >-
+            Found consistent direct associations between weekly affect and sickness behavior,
+            with no indirect effects through salivary cortisol or CRP.
+
+      - position: Research Intern
+        company: Brain Signal & Synapse Research Lab, DGIST · Daegu
+        date: Jan 5 – Jan 30, 2026
+        highlights:
+          - >-
+            Replicated an experiment previously established in the lab: recorded whole-cell
+            patch-clamp currents from KCNQ2/3-expressing cells (n = 11) and endogenous K+ current
+            controls (n = 16).
+          - >-
+            Tested M1 receptor agonist (Oxo-M) effects in cells co-expressing M1R and KCNQ2/3
+            (n = 11) versus KCNQ2/3 alone (n = 7).
+          - Trained in FRET and confocal imaging; produced a first-author lab poster.
+
+      - position: Undergraduate Research Assistant
+        company: Prof. Yun Hee Sung's Lab, Kyungnam University · Changwon
+        date: Oct 8 – Nov 8, 2024
+        highlights:
+          - >-
+            Wrote 18 daily research logs and a 33-page summary report on how sympathetic
+            hyperactivity affects proprioception and motor control in chronic pain, dizziness,
+            and neck and shoulder disorders.
+          - >-
+            Reviewed 2–3 papers assigned by the professor plus additional sources, and presented
+            the synthesis to 2 graduate students in the lab.
+
+      - position: First Author and Presenter — Vestibular Rehabilitation RCT Poster
+        company: Prof. Yun Hee Sung's Lab, Kyungnam University · Changwon
+        date: Sep 7, 2024
+        highlights:
+          - >-
+            Prepared and presented the team's poster (role centered on the presentation, not the
+            study) at the 36th International Meeting of Physical Therapy Science in Korea;
+            Outstanding Poster Award (team, Prof. Yun Hee Sung's Lab).
+          - >-
+            Subacute stroke patients were randomized to four weeks of sitting-position vestibular
+            rehabilitation (n = 11; eye–head and head–trunk coordination on progressively less
+            stable surfaces) or conventional physical therapy (n = 12). The vestibular group
+            showed improved dynamic sitting balance and coordination (TIS), reach distance (mFRT),
+            and gait velocity, cadence, and pelvic symmetry measured with a wearable sensor
+            (BTS G-Walk).
+
+      - position: Undergraduate Research Assistant
+        company: Rehabilitation Assistive Technology Lab (Prof. Gyu Chang Lee), Kyungnam University · Changwon
+        date: Dec 2021 – Oct 2022
+        highlights:
+          - >-
+            Guided participants through device use and evaluation forms in a usability evaluation
+            of a one-handed indoor mobile gait trainer for stroke patients with hemiparesis.
+          - >-
+            Edited 10+ manuscripts by the professor and lab researchers for journal submission
+            (reference formatting to journal style, grammar); conducted market and literature
+            research on assistive gait technology and transfer devices.
+          - >-
+            Period includes a regional industry–academia project (Jun – Jul 2022) within the
+            National Rehabilitation Center rehabilitation-robot translational research program.
+
+    # ── CLINICAL EXPERIENCE ────────────────────────────────────────────────
+    clinical_experience:
+      - position: Physical Therapy Aide
+        company: Pyeong-Hwa Sanitarium for Elderly · Busan
+        date: Oct 2022 – Jul 2024
+        highlights:
+          - Prepared light, heat, and electrotherapy for residents over 427 h (alternative military service).
+      - position: Observation
+        company: Medihub Physical Therapy · Jamaica, NY
+        date: Sep – Oct 2023
+        highlights:
+          - Observed 172 h of orthopedic outpatient care.
+      - position: Observation
+        company: Professional Physical Therapy · Kew Gardens, NY
+        date: Sep – Oct 2023
+        highlights:
+          - Observed 28 h of neurologic (Parkinson's) and pre-/post-surgical knee and ankle care.
+      - position: Observation
+        company: NEURO Studio · Osaka
+        date: Feb 2024
+        highlights:
+          - Observed 6 h of outpatient stroke rehabilitation.
+
+    # ── CONTINUING EDUCATION ───────────────────────────────────────────────
+    continuing_education:
+      - name: 'Cadaver Course: Anatomy & Kinesiology (upper and lower extremity)'
+        summary: TEAM PHYSIO · 4 h
+        date: May 2024
+      - name: 'Advanced Cadaver Course: Abdominopelvic & Ankle'
+        summary: TEAM PHYSIO · 4.5 h
+        date: May 2024
+      - name: Evaluation and Treatment of Shoulder & Knee Injuries
+        summary: Northeast Seminars, Natick, MA · 13 h
+        date: Aug 2024
+      - name: 'KVPTA VRT 1: Vestibular & Balance Physical Therapy'
+        summary: Korean Vestibular PT Association · 10 h
+        date: Oct 2024
+      - name: Task-Oriented Neuromuscular Approach (TONA), Basic Course
+        summary: Korean Academy of Neural Rehabilitation · 6 h
+        date: 2024
+      - name: Orthopedic Physical Assessment (David J. Magee)
+        summary: EXSCI Research · online
+        date: Jan 2024
+      - name: Brain Science Course
+        summary: Neuroscience Story Academy
+        date: Mar 2024
+      - name: 2024 Fascia Update
+        summary: EXSCI Research · online
+        date: Dec 2023
+      - name: The Motor Control Series 2
+        summary: EXSCI Research
+        date: Dec 2022
+      - name: 'DNAR: Disc & Nerve Disease Approach and Resolution'
+        summary: PT_INFORM
+        date: 2022
+
+    # ── CONFERENCES ATTENDED ───────────────────────────────────────────────
+    conferences_attended:
+      - name: International Symposium for Space Medicine
+        summary: K-Health MIRAE Initiative & Korea University College of Medicine · Seoul
+        date: May 2025, Sep 2025
+
+    # ── EDUCATION ──────────────────────────────────────────────────────────
+    education:
+      - institution: Yonsei University, Underwood International College
+        area: B.Eng. in Bio-Convergence, Division of Integrated Science and Engineering · Seoul
+        date: Mar 2025 – Present
+        highlights:
+          - >-
+            In progress, expected Feb 2028. Double major Sport Industry Studies; interdisciplinary
+            major Cognitive Science. GPA 3.64/4.30.
+      - institution: Kyungnam University
+        area: Physical Therapy (93 credits, transferred to Yonsei) · Changwon
+        date: Mar 2021 – Dec 2024
+        highlights:
+          - >-
+            GPA 4.32/4.50, ranked 4th of 45. Clinical Kinesiology, Anatomy, Orthopedics (A+).
+            Leave of absence for mandatory military service, Oct 2022 – Jul 2024.
+      - institution: Boston University
+        area: Summer Session (non-degree) · Boston, MA
+        date: Jul 2024 – Aug 2024
+        highlights:
+          - >-
+            GPA 3.85/4.00. Human Physiology (A−); recorded surface EMG with an iWorx LS4 system
+            in the physiology laboratory.
+      - institution: Seoul Cyber University
+        area: Health Administration and Counseling Psychology (72 credits) · Seoul
+        date: Mar 2023 – Jun 2024
+        highlights:
+          - >-
+            GPA 4.17/4.50. Anatomy and Physiology (A+), University Physics (A+), Health Statistics
+            (A), Psychological Statistics (A).
+      - institution: Kosin University
+        area: Global Business (18 credits) · Busan
+        date: Mar 2020 – Jun 2020
+        highlights:
+          - GPA 4.18/4.50; left after changing career direction to physical therapy.
+      - institution: Gaesung High School
+        area: Busan
+        date: Mar 2017 – Feb 2020
+        highlights:
+          - Baseball student-athlete for all 3 years; 107th graduating class.
+
+    # ── PROJECTS AND LEADERSHIP ────────────────────────────────────────────
+    projects_and_leadership:
+      - position: Founding Team Member — WELORA
+        company: 'IHEI Workstation, Yonsei University · Team lead: Yunjeong Jeong · [App Store](https://apps.apple.com/kr/app/welora/id6781611676)'
+        date: Jul 2025 – Present
+        highlights:
+          - >-
+            Center comparison and trial-booking app for families of children with developmental
+            disabilities, launched 2026.
+          - >-
+            Named the project and shaped its initial psychomotor-based program concept; conducted
+            user interviews and contributed to 2 caregiver surveys that set feature priorities.
+          - >-
+            Attended events hosted by the social venture startup society AIM and provided remote
+            support work; 3 team awards.
+
+      - position: Team Leader — Ieum (이음)
+        company: 2026 Fall IHEI Workstation, Yonsei University
+        date: Sep 2026 – Present
+        highlights:
+          - >-
+            Lead a 4-member team through a review of telerehabilitation in Korea (regulation,
+            reimbursement, physical therapist scope of practice) and needs assessments with
+            clinicians, patients, and caregivers.
+          - >-
+            Adjusted the team's direction from telerehabilitation to a remote, task-oriented
+            exercise program because of Medical Service Act limits on non-clinician
+            rehabilitation services.
+
+      - position: Member · Vice President · President · Advisory Board — CogSci:IN
+        company: Cognitive Science Academic Society, Yonsei University
+        date: Mar 2025 – Present
+        highlights:
+          - >-
+            Conceived and proposed STEM Union, Yonsei's first joint academic exchange among STEM
+            student societies (CogSci:IN, AYUI, CIRY), and led initial planning and outreach
+            before handing execution to the succeeding president (first meeting, Aug 2026: about
+            70 students, 31 posters, and 5 faculty members).
+          - >-
+            Initiated the Space Neuroscience Bioinformatics Project using NASA OSDR data and
+            developed its concept and research direction (not involved in the data analysis);
+            the team poster received the CogSci:IN Poster Award.
+          - >-
+            Led a Motor Behavior & Cognition research group in developing a pilot fNIRS paradigm
+            on pain empathy in athletes; the experiment was not completed (corresponding author
+            of the project report).
+
+      - position: Player, Playing Coach & Team Manager — Ironbats (쇠방망이)
+        company: College of Engineering Baseball Club, Yonsei University
+        date: Mar 2025 – Present
+        highlights:
+          - >-
+            Pitcher and catcher; assist pitchers' training. Team finished 1st overall in the 2026
+            YBO regular season. Former high-school baseball student-athlete.
+          - >-
+            As team manager (Fall 2026), produce the club's game videos, season graphics, and
+            game-day announcements.
+
+      - position: Founder and President — KU PIONEERS
+        company: 'English Communication and Pre-Global Physiotherapist Society, Kyungnam University · Advisor: Prof. Yun Hee Sung'
+        date: Sep 2024 – Jun 2025
+        highlights:
+          - >-
+            Founded the society in Fall 2024 and ran 8–9 activities per semester for 11 members
+            with 4 executive officers: English practice and workshops on North American physical
+            therapy licensure, graduate admissions, and global healthcare systems. The society
+            continued through Spring 2025 after the transfer to Yonsei.
+
+      - position: Member — MIND (formerly MOVE)
+        company: 'Orthopedic Physical Therapy Academic Society, Kyungnam University · Advisor: Prof. Hyunsik Yoon'
+        date: Sep 2024 – Dec 2024
+        highlights:
+          - >-
+            Presented on hand arthrology and kinematics (CMC, MCP, and IP joints) and deformities
+            after peripheral nerve injury; reviewed haptic rehabilitation robotics (ReHapticknob)
+            and proprioceptive retraining.
+
+      - position: Team Leader — K-ESG Social Lab (Team 바른PT)
+        company: Kyungnam University
+        date: Oct 2024 – Dec 2024
+        highlights:
+          - >-
+            Led a six-member team that built a seven-domain survey on sedentary behavior and
+            musculoskeletal symptoms and designed a corrective exercise program for the neck,
+            shoulders, lower back, knees, and ankles; filmed exercise videos linked by QR code
+            from 10 posters across 7 campus buildings.
+
+    # ── LANGUAGES ──────────────────────────────────────────────────────────
+    languages:
+      - Korean (native); English (TOEFL iBT 96, TOEIC 950; Nov 2024).
+
+    # ── PUBLICATIONS & PRESENTATIONS ───────────────────────────────────────
+    # 하위 제목은 **굵은 대문자** 줄로 구분, 각 문헌은 APA 문자열 그대로
+    publications_&_presentations:
+      - '**PREPRINT & ABSTRACT**'
+      - >-
+        Jeong, Y., & **Hyun, S.** (2026). Responses to unannounced rule changes in adults with
+        developmental disabilities: A community-based pilot study with consumer-grade EEG.
+        *bioRxiv*. [doi.org/10.64898/2026.10.17.759777](https://doi.org/10.64898/2026.10.17.759777)
+      - >-
+        **Hyun, S.**, Sohn, J.-E., Tak, G.-H., Ha, S.-Y., & Sung, Y.-H. (2024). Effects of
+        vestibular rehabilitation therapy applied in sitting position on trunk control, balance,
+        and gait in subacute stroke patients: Study protocol for a randomized controlled trial
+        [Abstract; poster presented by first author; Outstanding Poster Award]. 36th
+        International Meeting of Physical Therapy Science in Korea, Konyang University.
+        *Journal of Physical Therapy Science*, 36(Suppl. 1), S1_1.
+        [doi.org/10.1589/jpts.36.Suppl.1_S1_1](https://doi.org/10.1589/jpts.36.Suppl.1_S1_1)
+      - '**POSTERS & TALKS**'
+      - >-
+        Kim, J., Moon, J., Min, J., & **Hyun, S.** (2026, Aug). Spaceflight-associated stress
+        induces immune remodeling and blood–brain barrier vulnerability [Poster; project
+        initiator, concept and research development; presented by J. Kim; CogSci:IN Poster
+        Award]. 1st STEM Union Academic Exchange, Yonsei University.
+      - >-
+        **Hyun, S.**, & Moon, J. (2026, Feb). Space neuroscience: How the space environment
+        affects the brain and nervous system [Oral presentation]. CogSci:IN Open Session, Yonsei
+        University.
+      - >-
+        Moon, J., & **Hyun, S.** (2026, Feb). Neuroscience of sleep: How does brain activity
+        change in PTSD groups? [Poster]. CogSci:IN Open Session, Yonsei University.
+      - >-
+        **Hyun, S.**, Kwon, N., & Suh, B.-C. (2026, Jan). KCNQ2/3 channel modulation via
+        muscarinic receptor: Correlating PI(4,5)P2 hydrolysis kinetics with channel inhibition
+        [Research poster]. DGIST.
+      - >-
+        **Hyun, S.**, Moon, J., & Chang, H. H. V. (2025, Dec). Space radiation and the brain:
+        Neurocognitive effects of galactic cosmic radiation in mice [Poster, narrative review].
+        10th UIC Science Fair, Yonsei University.
+      - '**REPORTS & NOTES**'
+      - >-
+        Kim, Y., Kim, Y. N., & **Hyun, S.** (corresponding author). (2025). Does athletic
+        expertise modulate vicarious pain empathy? [Project report abstract; experiment not
+        completed]. CogSci:IN Motor & Behavior Research Group, Yonsei University.
+      - >-
+        **Hyun, S.** (2025). The neuroscience of pain: From basics to clinical implications
+        [Study notes, 14 pages, in Korean]. CogSci:IN, Yonsei University.
+
+    # ── HONORS AND AWARDS ──────────────────────────────────────────────────
+    honors_and_awards:
+      - name: CogSci:IN Poster Award (team)
+        summary: 1st STEM Union Academic Exchange, Yonsei University
+        date: Aug 2026
+      - name: Top Excellence Award (team, WELORA)
+        summary: >-
+          LOOKIE 2026 Start-up Demo Day (AI-Centered University programs of Korea, Sogang, and
+          Yonsei Universities)
+        date: Jul 2026
+      - name: Grand Prize (team, WELORA)
+        summary: Semi-Demo Day, Social Venture Startup Society AIM
+        date: Jul 2026
+      - name: Excellence Award (team, WELORA)
+        summary: 2025 IHEI Summer Workstation, Yonsei University
+        date: Aug 2025
+      - name: "Grand Prize; Judges' Choice Award"
+        summary: University-wide English Speech Contest, Kyungnam University; 24th IYF English Speech Contest
+        date: Nov 2024
+      - name: Excellence Award in Activity (team)
+        summary: K-ESG Social Lab, Kyungnam University
+        date: Nov 2024
+      - name: Outstanding Poster Award (team, Prof. Yun Hee Sung's Lab)
+        summary: 36th International Meeting of Physical Therapy Science in Korea
+        date: Sep 2024
+
+    # ── REFERENCES ─────────────────────────────────────────────────────────
+    # 공개 저장소라 추천인 연락처는 넣지 않음 (개별 지원서용 PDF에만 추가)
+    references:
+      - Available upon request.
+
+# ──────────────────────────────────────────────────────────────────────────────
+#  디자인 (보통은 건드릴 필요 없음)
+# ──────────────────────────────────────────────────────────────────────────────
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 1.6cm
+    bottom_margin: 1.6cm
+    left_margin: 1.6cm
+    right_margin: 1.6cm
+    show_footer: true
+    show_top_note: true
+  colors:
+    body: rgb(20, 20, 20)
+    name: rgb(0, 0, 0)
+    headline: rgb(40, 40, 40)
+    connections: rgb(40, 40, 40)
+    section_titles: rgb(0, 0, 0)
+    links: rgb(0, 0, 0)
+  typography:
+    line_spacing: 0.55em
+    alignment: left
+    date_and_location_column_alignment: right
+    font_family:
+      body: Source Sans 3
+      name: XCharter
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+    font_size:
+      body: 10pt
+      name: 26pt
+      headline: 10.5pt
+      connections: 9.5pt
+      section_titles: 1.15em
+    small_caps:
+      name: false
+      section_titles: true
+    bold:
+      name: true
+      headline: true
+      section_titles: true
+  header:
+    alignment: center
+    space_below_name: 0.35cm
+    space_below_headline: 0.3cm
+    connections:
+      show_icons: false
+      separator: ' | '
+      display_urls_instead_of_usernames: true
+      hyperlink: true
+  links:
+    underline: false
+    show_external_link_icon: false
+  section_titles:
+    type: with_full_line
+    line_thickness: 0.5pt
+    space_above: 0.45cm
+    space_below: 0.25cm
+  sections:
+    allow_page_break: true
+  entries:
+    date_and_location_width: 3.7cm
+    space_between_columns: 0.35cm
+    side_space: 0cm
+    short_second_row: false
+    allow_page_break: false
+    highlights:
+      bullet: •
+      space_left: 0.1cm
+      space_above: 0.08cm
+      space_between_items: 0.06cm
+  templates:
+    footer: '*Suho Hyun — PAGE_NUMBER / TOTAL_PAGES*'
+    top_note: '*Last updated: CURRENT_DATE*'
+    experience_entry:
+      main_column: "**POSITION**\n*COMPANY*\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: DATE
+    education_entry:
+      main_column: "**INSTITUTION**\n*AREA*\nSUMMARY\nHIGHLIGHTS"
+      degree_column: null
+      date_and_location_column: DATE
+    normal_entry:
+      main_column: "**NAME**\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: DATE
+    one_line_entry:
+      main_column: "**LABEL:** DETAILS"
