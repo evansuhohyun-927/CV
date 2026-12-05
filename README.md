@@ -1,6 +1,6 @@
 # Suho Hyun — Curriculum Vitae
 
-📄 **[Download PDF](Suho_Hyun_CV.pdf)** · [Portfolio](https://evansuhohyun.netlify.app/) · [ORCID](https://orcid.org/0000-0001-6575-9411)
+📄 **[Download PDF](Suho_Hyun_CV.pdf)** · [Portfolio](https://evansuhohyun.github.io/) · [ORCID](https://orcid.org/0000-0001-6575-9411)
 
 ![CV page 1](preview/Suho_Hyun_CV_1.png)
 

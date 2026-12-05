@@ -14,7 +14,7 @@ cv:
   location: Seoul, South Korea
   email: evansuhohyun@yonsei.ac.kr
   # phone: "+82 10-2595-0568"   # 공개 저장소라 비활성화. 필요하면 앞의 # 지우기
-  website: https://evansuhohyun.netlify.app/
+  website: https://evansuhohyun.github.io/
   social_networks:
     - network: ORCID
       username: 0000-0001-6575-9411
